@@ -1,0 +1,6 @@
+{
+  "name": "Pemilihan Ketua RT Digital",
+  "description": "Portal pemilihan Ketua RT berbasis Google Sheets dan Google Drive dengan jendela ubah pilihan 5 menit dan panel admin lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
