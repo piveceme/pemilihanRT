@@ -998,7 +998,7 @@ export function AdminPanel({ onElectionUpdated }: AdminPanelProps) {
               </label>
               <input
                 type="url"
-                placeholder="https://script.google.com/macros/s/.../exec"
+                placeholder="https://script.google.com/macros/s/AKfycbzHs02vTONDtlkoZGaAMdlYvUafZklHyy9Xc679KbXjK0Lhd8s_KXmr50Bxt3ucRHvt/exec"
                 value={gasUrlInput}
                 disabled={Boolean(overview?.integration.using_env_url)}
                 onChange={(e) => setGasUrlInput(e.target.value)}
