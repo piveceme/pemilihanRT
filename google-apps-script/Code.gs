@@ -19,7 +19,7 @@ const DEFAULT_EDIT_WINDOW_SEC = 300; // 5 menit
  * agar endpoint admin hanya bisa dipanggil oleh server aplikasi Anda.
  */
 function getSharedSecret_() {
-  return PropertiesService.getScriptProperties().getProperty('https://script.google.com/macros/s/AKfycbzHs02vTONDtlkoZGaAMdlYvUafZklHyy9Xc679KbXjK0Lhd8s_KXmr50Bxt3ucRHvt/exec') || '';
+  return PropertiesService.getScriptProperties().getProperty('AKfycbzHs02vTONDtlkoZGaAMdlYvUafZklHyy9Xc679KbXjK0Lhd8s_KXmr50Bxt3ucRHvt') || '';
 }
 
 function verifySecret_(providedSecret) {
